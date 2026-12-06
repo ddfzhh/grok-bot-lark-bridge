@@ -1,0 +1,17 @@
+.env
+config.json
+secrets/
+*.dpapi
+*.dpapi.bak-*
+logs/
+*.log
+*.log.*
+*.log.prev
+seen.json
+threads.json
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+*.bak*

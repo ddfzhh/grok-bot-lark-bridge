@@ -1,0 +1,10 @@
+{
+  "appId": "cli_xxxxxxxxxxxxxxxx",
+  "botOpenId": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "ownerOpenId": "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "ownerDmChatId": "oc_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "webhookUrl": "https://example.com/your/webhook",
+  "names": {
+    "ou_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx": "Ada"
+  }
+}
